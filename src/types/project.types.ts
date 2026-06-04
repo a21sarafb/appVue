@@ -43,7 +43,11 @@ export interface CreateProjectDto {
   tags: string[]
 }
 
-export interface UpdateProjectDto extends Partial<CreateProjectDto> {}
+export interface UpdateProjectDto extends Partial<CreateProjectDto> {
+  progress?: number
+  taskCount?: number
+  completedTaskCount?: number
+}
 
 export interface ProjectFilters {
   search: string
