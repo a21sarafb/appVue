@@ -8,7 +8,6 @@
   import ChartWidget from '@/components/dashboard/ChartWidget.vue'
   import BaseSpinner from '@/components/ui/BaseSpinner.vue'
   import { MOCK_ACTIVITIES } from '@/utils/mock-data'
-  
 
   const authStore = useAuthStore()
   const { stats: projectStats, isLoading: projectsLoading, fetchProjects } = useProjects()
@@ -46,9 +45,19 @@
       <!-- Stats -->
       <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
         <StatCard label="Total Projects" :value="projectStats.total" color="#6366f1" />
-        <StatCard label="Active Projects" :value="projectStats.active" color="#10b981" subtext="Currently running" />
+        <StatCard
+          label="Active Projects"
+          :value="projectStats.active"
+          color="#10b981"
+          subtext="Currently running"
+        />
         <StatCard label="Total Tasks" :value="taskStats.total" color="#f59e0b" />
-        <StatCard label="Overdue Tasks" :value="taskStats.overdue" color="#ef4444" subtext="Need attention" />
+        <StatCard
+          label="Overdue Tasks"
+          :value="taskStats.overdue"
+          color="#ef4444"
+          subtext="Need attention"
+        />
       </div>
 
       <!-- Secondary stats -->
@@ -56,7 +65,12 @@
         <StatCard label="In Progress" :value="taskStats.inProgress" color="#8b5cf6" />
         <StatCard label="In Review" :value="taskStats.inReview" color="#f59e0b" />
         <StatCard label="Completed" :value="taskStats.done" color="#10b981" />
-        <StatCard label="Est. Hours" :value="taskStats.totalEstimatedHours" color="#06b6d4" subtext="Total estimated" />
+        <StatCard
+          label="Est. Hours"
+          :value="taskStats.totalEstimatedHours"
+          color="#06b6d4"
+          subtext="Total estimated"
+        />
       </div>
 
       <!-- Charts + Activity -->

@@ -21,7 +21,10 @@
 <template>
   <div class="min-h-screen">
     <!-- Notifications overlay -->
-    <NotificationsContainer :notifications="uiStore.notifications" @dismiss="uiStore.removeNotification" />
+    <NotificationsContainer
+      :notifications="uiStore.notifications"
+      @dismiss="uiStore.removeNotification"
+    />
 
     <!-- Layout switcher -->
     <AppLayout v-if="layout === 'app'">

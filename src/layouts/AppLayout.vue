@@ -33,10 +33,7 @@
     </Transition>
 
     <!-- Main content -->
-    <div
-      class="flex flex-col flex-1 min-w-0 transition-all duration-300"
-      :class="mainClass"
-    >
+    <div class="flex flex-col flex-1 min-w-0 transition-all duration-300" :class="mainClass">
       <Topbar @open-mobile-menu="isMobileMenuOpen = true" />
 
       <main class="flex-1 overflow-y-auto">
@@ -49,12 +46,12 @@
 </template>
 
 <style scoped>
-.fade-enter-active,
-.fade-leave-active {
-  transition: opacity 0.2s;
-}
-.fade-enter-from,
-.fade-leave-to {
-  opacity: 0;
-}
+  .fade-enter-active,
+  .fade-leave-active {
+    transition: opacity 0.2s;
+  }
+  .fade-enter-from,
+  .fade-leave-to {
+    opacity: 0;
+  }
 </style>

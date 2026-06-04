@@ -45,7 +45,13 @@ export type ViewMode = 'grid' | 'list'
 
 export interface ActivityItem {
   id: string
-  type: 'task_created' | 'task_updated' | 'task_done' | 'project_created' | 'project_updated' | 'comment_added'
+  type:
+    | 'task_created'
+    | 'task_updated'
+    | 'task_done'
+    | 'project_created'
+    | 'project_updated'
+    | 'comment_added'
   userId: string
   entityId: string
   entityType: 'task' | 'project'

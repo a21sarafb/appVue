@@ -38,14 +38,25 @@
           :class="sizeClasses[size]"
         >
           <!-- Header -->
-          <div v-if="title" class="flex items-center justify-between px-6 py-4 border-b border-slate-100">
+          <div
+            v-if="title"
+            class="flex items-center justify-between px-6 py-4 border-b border-slate-100"
+          >
             <h2 class="text-base font-semibold text-slate-900">{{ title }}</h2>
             <button
               class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition-colors"
               @click="emit('close')"
             >
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-                <path d="M2 2l12 12M14 2L2 14"/>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 16 16"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              >
+                <path d="M2 2l12 12M14 2L2 14" />
               </svg>
             </button>
           </div>
@@ -61,6 +72,13 @@
 </template>
 
 <style scoped>
-.modal-enter-active, .modal-leave-active { transition: all 0.2s ease; }
-.modal-enter-from, .modal-leave-to { opacity: 0; transform: scale(0.95); }
+  .modal-enter-active,
+  .modal-leave-active {
+    transition: all 0.2s ease;
+  }
+  .modal-enter-from,
+  .modal-leave-to {
+    opacity: 0;
+    transform: scale(0.95);
+  }
 </style>

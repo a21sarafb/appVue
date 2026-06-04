@@ -14,9 +14,13 @@
     defaultView: 'grid',
   })
 
-  watch(user, (u) => {
-    if (u) Object.assign(prefs, u.preferences)
-  }, { immediate: true })
+  watch(
+    user,
+    (u) => {
+      if (u) Object.assign(prefs, u.preferences)
+    },
+    { immediate: true }
+  )
 
   async function save(): Promise<void> {
     await updateProfile({ preferences: { ...prefs } })

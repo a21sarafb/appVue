@@ -56,7 +56,8 @@ export const MOCK_PROJECTS: Project[] = [
   {
     id: 'proj-1',
     name: 'E-Commerce Platform',
-    description: 'Complete redesign and rebuild of the main e-commerce platform with modern tech stack.',
+    description:
+      'Complete redesign and rebuild of the main e-commerce platform with modern tech stack.',
     status: ProjectStatus.ACTIVE,
     priority: Priority.HIGH,
     color: '#6366f1',
@@ -74,7 +75,8 @@ export const MOCK_PROJECTS: Project[] = [
   {
     id: 'proj-2',
     name: 'Mobile App v2.0',
-    description: 'Major feature update for the mobile application including new UX and performance improvements.',
+    description:
+      'Major feature update for the mobile application including new UX and performance improvements.',
     status: ProjectStatus.ACTIVE,
     priority: Priority.URGENT,
     color: '#f59e0b',
@@ -128,7 +130,8 @@ export const MOCK_PROJECTS: Project[] = [
   {
     id: 'proj-5',
     name: 'Design System v3',
-    description: 'Comprehensive design system refresh with new component library and documentation.',
+    description:
+      'Comprehensive design system refresh with new component library and documentation.',
     status: ProjectStatus.COMPLETED,
     priority: Priority.LOW,
     color: '#ec4899',
@@ -150,7 +153,8 @@ export const MOCK_TASKS: Task[] = [
   {
     id: 'task-1',
     title: 'Implement checkout flow with Stripe',
-    description: 'Build the complete checkout experience including payment processing, order confirmation, and receipt emails.',
+    description:
+      'Build the complete checkout experience including payment processing, order confirmation, and receipt emails.',
     status: TaskStatus.IN_PROGRESS,
     priority: Priority.HIGH,
     projectId: 'proj-1',
@@ -165,7 +169,8 @@ export const MOCK_TASKS: Task[] = [
   {
     id: 'task-2',
     title: 'Product search and filtering UI',
-    description: 'Design and implement advanced search functionality with faceted filters, sorting, and pagination.',
+    description:
+      'Design and implement advanced search functionality with faceted filters, sorting, and pagination.',
     status: TaskStatus.IN_REVIEW,
     priority: Priority.HIGH,
     projectId: 'proj-1',
@@ -180,7 +185,8 @@ export const MOCK_TASKS: Task[] = [
   {
     id: 'task-3',
     title: 'Shopping cart state management',
-    description: 'Implement persistent cart using Pinia with local storage sync and API synchronization.',
+    description:
+      'Implement persistent cart using Pinia with local storage sync and API synchronization.',
     status: TaskStatus.DONE,
     priority: Priority.HIGH,
     projectId: 'proj-1',
@@ -195,7 +201,8 @@ export const MOCK_TASKS: Task[] = [
   {
     id: 'task-4',
     title: 'Product detail page redesign',
-    description: 'Redesign product detail pages with improved image gallery, reviews section, and related products.',
+    description:
+      'Redesign product detail pages with improved image gallery, reviews section, and related products.',
     status: TaskStatus.TODO,
     priority: Priority.MEDIUM,
     projectId: 'proj-1',
@@ -210,7 +217,8 @@ export const MOCK_TASKS: Task[] = [
   {
     id: 'task-5',
     title: 'Inventory management API endpoints',
-    description: 'Build REST API endpoints for inventory tracking, stock updates, and low-stock alerts.',
+    description:
+      'Build REST API endpoints for inventory tracking, stock updates, and low-stock alerts.',
     status: TaskStatus.TODO,
     priority: Priority.MEDIUM,
     projectId: 'proj-1',
@@ -226,7 +234,8 @@ export const MOCK_TASKS: Task[] = [
   {
     id: 'task-6',
     title: 'Onboarding flow redesign',
-    description: 'Create new user onboarding experience with interactive tutorial and progressive disclosure.',
+    description:
+      'Create new user onboarding experience with interactive tutorial and progressive disclosure.',
     status: TaskStatus.IN_PROGRESS,
     priority: Priority.URGENT,
     projectId: 'proj-2',
@@ -241,7 +250,8 @@ export const MOCK_TASKS: Task[] = [
   {
     id: 'task-7',
     title: 'Push notification system',
-    description: 'Integrate Firebase Cloud Messaging for push notifications with deep linking support.',
+    description:
+      'Integrate Firebase Cloud Messaging for push notifications with deep linking support.',
     status: TaskStatus.DONE,
     priority: Priority.HIGH,
     projectId: 'proj-2',
@@ -256,7 +266,8 @@ export const MOCK_TASKS: Task[] = [
   {
     id: 'task-8',
     title: 'Performance optimization - initial load',
-    description: 'Reduce app initial load time by 40% through code splitting, lazy loading, and asset optimization.',
+    description:
+      'Reduce app initial load time by 40% through code splitting, lazy loading, and asset optimization.',
     status: TaskStatus.TODO,
     priority: Priority.HIGH,
     projectId: 'proj-2',
@@ -272,7 +283,8 @@ export const MOCK_TASKS: Task[] = [
   {
     id: 'task-9',
     title: 'Design dashboard wireframes',
-    description: 'Create detailed wireframes for all dashboard views including mobile responsive layouts.',
+    description:
+      'Create detailed wireframes for all dashboard views including mobile responsive layouts.',
     status: TaskStatus.DONE,
     priority: Priority.HIGH,
     projectId: 'proj-3',
@@ -287,7 +299,8 @@ export const MOCK_TASKS: Task[] = [
   {
     id: 'task-10',
     title: 'Data pipeline for real-time metrics',
-    description: 'Set up WebSocket-based data pipeline for streaming real-time KPI updates to the dashboard.',
+    description:
+      'Set up WebSocket-based data pipeline for streaming real-time KPI updates to the dashboard.',
     status: TaskStatus.TODO,
     priority: Priority.MEDIUM,
     projectId: 'proj-3',
@@ -302,7 +315,8 @@ export const MOCK_TASKS: Task[] = [
   {
     id: 'task-11',
     title: 'Chart component library',
-    description: 'Build reusable chart components (line, bar, pie, area) with consistent styling and interactions.',
+    description:
+      'Build reusable chart components (line, bar, pie, area) with consistent styling and interactions.',
     status: TaskStatus.IN_PROGRESS,
     priority: Priority.MEDIUM,
     projectId: 'proj-3',
@@ -318,7 +332,8 @@ export const MOCK_TASKS: Task[] = [
   {
     id: 'task-12',
     title: 'GraphQL schema design',
-    description: 'Design the complete GraphQL schema covering all existing REST endpoints and new capabilities.',
+    description:
+      'Design the complete GraphQL schema covering all existing REST endpoints and new capabilities.',
     status: TaskStatus.IN_REVIEW,
     priority: Priority.HIGH,
     projectId: 'proj-4',
@@ -333,7 +348,8 @@ export const MOCK_TASKS: Task[] = [
   {
     id: 'task-13',
     title: 'Authentication middleware migration',
-    description: 'Migrate existing JWT authentication middleware to new gateway with backward compatibility.',
+    description:
+      'Migrate existing JWT authentication middleware to new gateway with backward compatibility.',
     status: TaskStatus.TODO,
     priority: Priority.MEDIUM,
     projectId: 'proj-4',

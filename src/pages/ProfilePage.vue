@@ -14,13 +14,17 @@
     department: '',
   })
 
-  watch(user, (u) => {
-    if (u) {
-      form.name = u.name
-      form.jobTitle = u.jobTitle
-      form.department = u.department
-    }
-  }, { immediate: true })
+  watch(
+    user,
+    (u) => {
+      if (u) {
+        form.name = u.name
+        form.jobTitle = u.jobTitle
+        form.department = u.department
+      }
+    },
+    { immediate: true }
+  )
 
   async function handleSave(): Promise<void> {
     await updateProfile({
@@ -68,11 +72,15 @@
             </div>
             <div class="flex justify-between">
               <dt class="text-slate-500">Notifications</dt>
-              <dd class="font-medium text-slate-700">{{ user.preferences.notifications ? 'Enabled' : 'Disabled' }}</dd>
+              <dd class="font-medium text-slate-700">
+                {{ user.preferences.notifications ? 'Enabled' : 'Disabled' }}
+              </dd>
             </div>
             <div class="flex justify-between">
               <dt class="text-slate-500">Default view</dt>
-              <dd class="font-medium text-slate-700 capitalize">{{ user.preferences.defaultView }}</dd>
+              <dd class="font-medium text-slate-700 capitalize">
+                {{ user.preferences.defaultView }}
+              </dd>
             </div>
           </dl>
         </BaseCard>

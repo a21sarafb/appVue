@@ -11,8 +11,14 @@
   async function handleSubmit(): Promise<void> {
     error.email = ''
     error.password = ''
-    if (!form.email) { error.email = 'Email is required'; return }
-    if (!form.password) { error.password = 'Password is required'; return }
+    if (!form.email) {
+      error.email = 'Email is required'
+      return
+    }
+    if (!form.password) {
+      error.password = 'Password is required'
+      return
+    }
     try {
       await login({ email: form.email, password: form.password })
     } catch {
@@ -80,7 +86,9 @@
           {{ acc.label }}
         </button>
       </div>
-      <p class="text-xs text-slate-600 text-center mt-2">password: <span class="text-slate-500">password123</span></p>
+      <p class="text-xs text-slate-600 text-center mt-2">
+        password: <span class="text-slate-500">password123</span>
+      </p>
     </div>
   </div>
 </template>

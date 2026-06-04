@@ -10,9 +10,20 @@
 </script>
 
 <template>
-  <div class="bg-white rounded-xl border border-slate-100 shadow-card p-6 flex flex-col items-center text-center gap-4">
-    <div class="w-20 h-20 rounded-full bg-primary-600 flex items-center justify-center text-2xl font-bold text-white">
-      {{ user.name.split(' ').map(p => p[0]).join('').toUpperCase().slice(0, 2) }}
+  <div
+    class="bg-white rounded-xl border border-slate-100 shadow-card p-6 flex flex-col items-center text-center gap-4"
+  >
+    <div
+      class="w-20 h-20 rounded-full bg-primary-600 flex items-center justify-center text-2xl font-bold text-white"
+    >
+      {{
+        user.name
+          .split(' ')
+          .map((p) => p[0])
+          .join('')
+          .toUpperCase()
+          .slice(0, 2)
+      }}
     </div>
     <div>
       <h2 class="text-lg font-semibold text-slate-900">{{ user.name }}</h2>

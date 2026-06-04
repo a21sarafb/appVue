@@ -15,27 +15,52 @@
 </script>
 
 <template>
-  <div class="min-h-screen bg-gradient-to-br from-slate-900 via-primary-950 to-slate-900 flex flex-col items-center justify-center p-6 text-center">
-    <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.15) 1px, transparent 0); background-size: 32px 32px;" />
+  <div
+    class="min-h-screen bg-gradient-to-br from-slate-900 via-primary-950 to-slate-900 flex flex-col items-center justify-center p-6 text-center"
+  >
+    <div
+      class="absolute inset-0 opacity-10"
+      style="
+        background-image: radial-gradient(
+          circle at 1px 1px,
+          rgba(255, 255, 255, 0.15) 1px,
+          transparent 0
+        );
+        background-size: 32px 32px;
+      "
+    />
 
     <div class="relative z-10 max-w-2xl">
       <div class="flex items-center justify-center gap-3 mb-10">
-        <div class="w-12 h-12 rounded-xl bg-primary-500 flex items-center justify-center shadow-lg shadow-primary-500/30">
+        <div
+          class="w-12 h-12 rounded-xl bg-primary-500 flex items-center justify-center shadow-lg shadow-primary-500/30"
+        >
           <svg width="24" height="24" viewBox="0 0 20 20" fill="none">
-            <path d="M3 5h14M3 10h9M3 15h6" stroke="white" stroke-width="2" stroke-linecap="round"/>
-            <circle cx="16" cy="13" r="3" fill="white"/>
-            <path d="M14.8 13l.8.8 1.6-1.6" stroke="#4f46e5" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path
+              d="M3 5h14M3 10h9M3 15h6"
+              stroke="white"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+            <circle cx="16" cy="13" r="3" fill="white" />
+            <path
+              d="M14.8 13l.8.8 1.6-1.6"
+              stroke="#4f46e5"
+              stroke-width="1.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
           </svg>
         </div>
         <span class="text-2xl font-bold text-white tracking-tight">TaskFlow</span>
       </div>
 
       <h1 class="text-4xl sm:text-5xl font-bold text-white mb-6 leading-tight">
-        Manage projects &amp;<br>tasks with clarity
+        Manage projects &amp;<br />tasks with clarity
       </h1>
       <p class="text-lg text-slate-400 mb-10 leading-relaxed">
-        A modern project management SaaS built with Vue 3, TypeScript, and Pinia.
-        Beautifully designed for teams that ship.
+        A modern project management SaaS built with Vue 3, TypeScript, and Pinia. Beautifully
+        designed for teams that ship.
       </p>
 
       <div class="flex flex-wrap gap-4 justify-center">

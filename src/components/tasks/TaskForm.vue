@@ -62,7 +62,9 @@
 
   watch(
     () => props.defaultProjectId,
-    (id) => { if (id && !form.projectId) form.projectId = id },
+    (id) => {
+      if (id && !form.projectId) form.projectId = id
+    },
     { immediate: true }
   )
 
@@ -81,9 +83,7 @@
     { value: Priority.URGENT, label: 'Urgent' },
   ]
 
-  const projectOptions = computed(() =>
-    props.projects.map((p) => ({ value: p.id, label: p.name }))
-  )
+  const projectOptions = computed(() => props.projects.map((p) => ({ value: p.id, label: p.name })))
 
   function validate(): boolean {
     Object.keys(errors).forEach((k) => delete errors[k])
@@ -111,7 +111,13 @@
 
 <template>
   <div class="p-6 space-y-5">
-    <BaseInput v-model="form.title" label="Task Title" placeholder="e.g. Implement checkout flow" required :error="errors.title" />
+    <BaseInput
+      v-model="form.title"
+      label="Task Title"
+      placeholder="e.g. Implement checkout flow"
+      required
+      :error="errors.title"
+    />
     <div class="flex flex-col gap-1.5">
       <label class="text-sm font-medium text-slate-700">Description</label>
       <textarea
@@ -138,10 +144,19 @@
 
     <div class="grid grid-cols-2 gap-4">
       <BaseInput v-model="form.dueDate" type="date" label="Due Date" />
-      <BaseInput v-model="form.estimatedHours" type="number" label="Estimated Hours" placeholder="0" />
+      <BaseInput
+        v-model="form.estimatedHours"
+        type="number"
+        label="Estimated Hours"
+        placeholder="0"
+      />
     </div>
 
-    <BaseInput v-model="form.tagsString" label="Tags" placeholder="frontend, api (comma separated)" />
+    <BaseInput
+      v-model="form.tagsString"
+      label="Tags"
+      placeholder="frontend, api (comma separated)"
+    />
 
     <div class="flex justify-end gap-3 pt-2 border-t border-slate-100">
       <BaseButton variant="secondary" @click="$emit('cancel')">Cancel</BaseButton>

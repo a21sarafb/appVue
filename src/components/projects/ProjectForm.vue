@@ -69,13 +69,23 @@
     { value: Priority.URGENT, label: 'Urgent' },
   ]
 
-  const colorOptions = ['#6366f1', '#f59e0b', '#10b981', '#8b5cf6', '#ec4899', '#ef4444', '#3b82f6', '#14b8a6']
+  const colorOptions = [
+    '#6366f1',
+    '#f59e0b',
+    '#10b981',
+    '#8b5cf6',
+    '#ec4899',
+    '#ef4444',
+    '#3b82f6',
+    '#14b8a6',
+  ]
 
   function validate(): boolean {
     Object.keys(errors).forEach((k) => delete errors[k])
     if (!form.name.trim()) errors.name = 'Project name is required'
     if (!form.endDate) errors.endDate = 'End date is required'
-    if (form.endDate && form.startDate && form.endDate < form.startDate) errors.endDate = 'End date must be after start date'
+    if (form.endDate && form.startDate && form.endDate < form.startDate)
+      errors.endDate = 'End date must be after start date'
     return Object.keys(errors).length === 0
   }
 
@@ -97,7 +107,13 @@
 
 <template>
   <div class="p-6 space-y-5">
-    <BaseInput v-model="form.name" label="Project Name" placeholder="e.g. E-Commerce Platform" required :error="errors.name" />
+    <BaseInput
+      v-model="form.name"
+      label="Project Name"
+      placeholder="e.g. E-Commerce Platform"
+      required
+      :error="errors.name"
+    />
     <div class="flex flex-col gap-1.5">
       <label class="text-sm font-medium text-slate-700">Description</label>
       <textarea
@@ -115,7 +131,13 @@
 
     <div class="grid grid-cols-2 gap-4">
       <BaseInput v-model="form.startDate" type="date" label="Start Date" />
-      <BaseInput v-model="form.endDate" type="date" label="End Date" required :error="errors.endDate" />
+      <BaseInput
+        v-model="form.endDate"
+        type="date"
+        label="End Date"
+        required
+        :error="errors.endDate"
+      />
     </div>
 
     <div class="flex flex-col gap-1.5">
@@ -132,7 +154,12 @@
       </div>
     </div>
 
-    <BaseInput v-model="form.tagsString" label="Tags" placeholder="frontend, api, design (comma separated)" hint="Separate tags with commas" />
+    <BaseInput
+      v-model="form.tagsString"
+      label="Tags"
+      placeholder="frontend, api, design (comma separated)"
+      hint="Separate tags with commas"
+    />
 
     <div class="flex justify-end gap-3 pt-2 border-t border-slate-100">
       <BaseButton variant="secondary" @click="$emit('cancel')">Cancel</BaseButton>

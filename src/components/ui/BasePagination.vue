@@ -18,17 +18,23 @@
 
 <template>
   <div class="flex items-center justify-between gap-4">
-    <p class="text-sm text-slate-500">
-      Showing {{ from }}–{{ to }} of {{ total }}
-    </p>
+    <p class="text-sm text-slate-500">Showing {{ from }}–{{ to }} of {{ total }}</p>
     <div class="flex items-center gap-1">
       <button
         class="p-2 rounded-lg text-slate-500 hover:bg-slate-100 disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
         :disabled="page === 1"
         @click="emit('prev')"
       >
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-          <path d="M10 3L5 8l5 5"/>
+        <svg
+          width="16"
+          height="16"
+          viewBox="0 0 16 16"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+        >
+          <path d="M10 3L5 8l5 5" />
         </svg>
       </button>
 
@@ -41,7 +47,9 @@
         >
           {{ p }}
         </button>
-        <span v-else class="w-8 h-8 flex items-center justify-center text-slate-400 text-sm">…</span>
+        <span v-else class="w-8 h-8 flex items-center justify-center text-slate-400 text-sm"
+          >…</span
+        >
       </template>
 
       <button
@@ -49,8 +57,16 @@
         :disabled="page === totalPages"
         @click="emit('next')"
       >
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-          <path d="M6 3l5 5-5 5"/>
+        <svg
+          width="16"
+          height="16"
+          viewBox="0 0 16 16"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+        >
+          <path d="M6 3l5 5-5 5" />
         </svg>
       </button>
     </div>

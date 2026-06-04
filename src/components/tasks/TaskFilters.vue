@@ -40,8 +40,14 @@
     ...(props.projects ?? []).map((p) => ({ value: p.id, label: p.name })),
   ])
 
-  const hasActiveFilters = computed(() =>
-    !!(props.filters.search || props.filters.status || props.filters.priority || props.filters.projectId)
+  const hasActiveFilters = computed(
+    () =>
+      !!(
+        props.filters.search ||
+        props.filters.status ||
+        props.filters.priority ||
+        props.filters.projectId
+      )
   )
 </script>
 
@@ -75,12 +81,7 @@
         @update:model-value="emit('update', { projectId: $event as string })"
       />
     </div>
-    <BaseButton
-      v-if="hasActiveFilters"
-      variant="ghost"
-      size="sm"
-      @click="emit('clear')"
-    >
+    <BaseButton v-if="hasActiveFilters" variant="ghost" size="sm" @click="emit('clear')">
       Clear filters
     </BaseButton>
   </div>

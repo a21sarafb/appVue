@@ -13,8 +13,17 @@
   import { usePagination } from '@/composables/usePagination'
 
   const {
-    filteredTasks, isLoading, isSubmitting, filters,
-    fetchTasks, createTask, updateTask, deleteTask, moveTask, setFilters, clearFilters,
+    filteredTasks,
+    isLoading,
+    isSubmitting,
+    filters,
+    fetchTasks,
+    createTask,
+    updateTask,
+    deleteTask,
+    moveTask,
+    setFilters,
+    clearFilters,
   } = useTasks()
 
   const { projects, fetchProjects } = useProjects()
@@ -62,8 +71,16 @@
         <p class="text-sm text-slate-500 mt-1">View and manage all tasks across projects</p>
       </div>
       <BaseButton @click="openCreate">
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <path d="M8 2v12M2 8h12"/>
+        <svg
+          width="16"
+          height="16"
+          viewBox="0 0 16 16"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+        >
+          <path d="M8 2v12M2 8h12" />
         </svg>
         New Task
       </BaseButton>
@@ -71,7 +88,12 @@
 
     <!-- Filters -->
     <div class="mb-6">
-      <TaskFilters :filters="filters" :projects="projects" @update="setFilters" @clear="clearFilters" />
+      <TaskFilters
+        :filters="filters"
+        :projects="projects"
+        @update="setFilters"
+        @clear="clearFilters"
+      />
     </div>
 
     <!-- Loading -->

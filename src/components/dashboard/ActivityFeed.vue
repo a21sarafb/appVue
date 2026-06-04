@@ -19,7 +19,6 @@
     if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase()
     return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase()
   }
-
 </script>
 
 <template>
@@ -30,7 +29,9 @@
     </div>
     <ul v-else class="space-y-3">
       <li v-for="item in activities" :key="item.id" class="flex items-start gap-3">
-        <div class="w-7 h-7 rounded-full bg-primary-100 text-primary-700 flex items-center justify-center text-xs font-bold flex-shrink-0 mt-0.5">
+        <div
+          class="w-7 h-7 rounded-full bg-primary-100 text-primary-700 flex items-center justify-center text-xs font-bold flex-shrink-0 mt-0.5"
+        >
           {{ getUserInitials(item.userId) }}
         </div>
         <div class="min-w-0 flex-1">

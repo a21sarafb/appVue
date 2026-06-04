@@ -48,7 +48,9 @@ export const useProjectStore = defineStore('projects', () => {
 
   const totalProjects = computed(() => projects.value.length)
   const activeProjects = computed(() => projects.value.filter((p) => p.status === 'active').length)
-  const completedProjects = computed(() => projects.value.filter((p) => p.status === 'completed').length)
+  const completedProjects = computed(
+    () => projects.value.filter((p) => p.status === 'completed').length
+  )
   const allTags = computed(() => {
     const tagSet = new Set<string>()
     projects.value.forEach((p) => p.tags.forEach((t) => tagSet.add(t)))

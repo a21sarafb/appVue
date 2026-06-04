@@ -11,7 +11,17 @@
   import BaseSpinner from '@/components/ui/BaseSpinner.vue'
 
   const router = useRouter()
-  const { filteredProjects, isLoading, isSubmitting, filters, fetchProjects, createProject, updateProject, deleteProject, setFilters } = useProjects()
+  const {
+    filteredProjects,
+    isLoading,
+    isSubmitting,
+    filters,
+    fetchProjects,
+    createProject,
+    updateProject,
+    deleteProject,
+    setFilters,
+  } = useProjects()
 
   const showModal = ref(false)
   const editingProject = ref<Project | null>(null)
@@ -52,8 +62,16 @@
         <p class="text-sm text-slate-500 mt-1">Manage and track all your projects</p>
       </div>
       <BaseButton @click="openCreate">
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <path d="M8 2v12M2 8h12"/>
+        <svg
+          width="16"
+          height="16"
+          viewBox="0 0 16 16"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+        >
+          <path d="M8 2v12M2 8h12" />
         </svg>
         New Project
       </BaseButton>
